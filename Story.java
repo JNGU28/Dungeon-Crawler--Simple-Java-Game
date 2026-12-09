@@ -1,5 +1,4 @@
-/* This code and submitted assignment is my own work. It was written without consulting
-code written by other students or code from online resources. Jimmy Nguyen */
+
 
 import java.io.File;
 import java.io.FileNotFoundException;
