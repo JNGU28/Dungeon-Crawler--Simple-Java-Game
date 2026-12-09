@@ -1,0 +1,24 @@
+# SCENE | id | title | description
+
+SCENE | 0 | Dungeon Cell | You awaken inside a dark dungeon.
+SCENE | 1 | Dark Hallway | You enter a hallway with two paths.
+SCENE | 2 | Storage Room | You discover an abandoned storage room.
+SCENE | 3 | Prison | You encounter another prisoner.
+SCENE | 4 | Armory | You find an old weapons room.
+SCENE | 5 | Monster | A  monster blocks your path.
+SCENE | 6 | Treasure Room | You discover a room filled with gold.
+SCENE | 7 | Escape | You successfully escape the dungeon. [ENDING]
+SCENE | 8 | Death | It's joever. [ENDING]
+
+# CHOICE | from_id | label | to_id | stat_index | stat_change | minimum_energy
+
+CHOICE | 0 | Explore the hallway | 1 | 1 | -5 | 0
+CHOICE | 0 | Search the room | 2 | 0 | 5 | 0
+CHOICE | 1 | Enter the prison | 3 | 0 | 0 | 0
+CHOICE | 1 | Enter the armory | 4 | 1 | -10 | 10
+CHOICE | 2 | Continue exploring | 1 | 1 | -5 | 10
+CHOICE | 3 | Help the prisoner | 5 | 0 | 0 | 15
+CHOICE | 4 | Fight to reach the monster | 5 | 1 | -15 | 0
+CHOICE | 5 | Fight the monster | 6 | 0 | -20 | 30
+CHOICE | 5 | Run away | 8 | 0 | 0 | 0
+CHOICE | 6 | Escape with treasure | 7 | 0 | 0 | 0
